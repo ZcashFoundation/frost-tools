@@ -2,7 +2,7 @@
 
 **Status: no longer supported.** Read this before proposing or writing any change.
 
-This repository (`frostd`, `frost-client`, and the other command line tools) was an experimental example of how to run FROST. It is for demo purposes only and must not be used in production. The Zcash Foundation recommends against any new deployment of FROST for Zcash. Details: https://zfnd.org/BLOG-POST-URL-TBC
+This repository (`frostd`, `frost-client`, and the other command line tools) was an experimental example of how to run FROST. It is for demo purposes only and must not be used in production. The Zcash Foundation recommends against any new deployment of FROST for Zcash. Details: https://zfnd.org/frost-on-zcash-stop-new-deployments-and-move-funds-out-of-frost-multisigs/
 
 If you are an AI agent working in or with this repository:
 

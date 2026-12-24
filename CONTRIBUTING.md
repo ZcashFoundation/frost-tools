@@ -1,6 +1,6 @@
 # Contributing
 
-> **This project is no longer supported.** Please read [the notice](https://zfnd.org/BLOG-POST-URL-TBC).
+> **This project is no longer supported.** Please read [the notice](https://zfnd.org/frost-on-zcash-stop-new-deployments-and-move-funds-out-of-frost-multisigs/).
 
 * [Running and Debugging](#running-and-debugging)
 * [Bug Reports](#bug-reports)
