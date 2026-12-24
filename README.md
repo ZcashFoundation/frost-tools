@@ -1,5 +1,12 @@
 # Zcash Foundation FROST Demos
 
+> [!CAUTION]
+> **This project is no longer supported.** `frostd`, `frost-client`, and the other tools here were an experimental example of how to run FROST. They are for demo purposes only and must not be used in production.
+>
+> The Zcash Foundation recommends against any new deployment of FROST for Zcash, and asks anyone holding ZEC in a FROST multisig to move it out now. Read [the notice](https://zfnd.org/frost-on-zcash-stop-new-deployments-and-move-funds-out-of-frost-multisigs/).
+>
+> The `frostd` server hosted by the Foundation keeps running for the moment, with no promise of support. We are not reviewing pull requests or feature requests.
+
 This repository contains a set of command line demos that uses the [ZF
 FROST](https://frost.zfnd.org/) libraries and reference implementation. Their
 purpose is to:

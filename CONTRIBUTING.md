@@ -1,5 +1,7 @@
 # Contributing
 
+> **This project is no longer supported.** Please read [the notice](https://zfnd.org/frost-on-zcash-stop-new-deployments-and-move-funds-out-of-frost-multisigs/).
+
 * [Running and Debugging](#running-and-debugging)
 * [Bug Reports](#bug-reports)
 * [Pull Requests](#pull-requests)
@@ -13,21 +15,13 @@ how to build, run, and use the FROST command line demos.
 ## Bug Reports
 [bug-reports]: #bug-reports
 
-Please [create an issue](https://github.com/ZcashFoundation/frost-zcash-demo/issues/new) on the FROST issue tracker.
+Please [create an issue](https://github.com/ZcashFoundation/frost-tools/issues/new) on the FROST issue tracker.
 
 ## Pull Requests
 [pull-requests]: #pull-requests
 
-PRs are welcome for small and large changes, but please don't make large PRs
-without coordinating with us via the [issue tracker](https://github.com/ZcashFoundation/frost-zcash-demo/issues) or [Discord](https://discord.gg/muKwd2F83D). This helps
-increase development coordination and makes PRs easier to merge. Low-effort PRs, including but not limited to fixing typos and grammatical corrections, will generally be redone by us to dissuade metric farming.
+We are not reviewing pull requests or feature requests for this repository, and new ones will be
+closed. The code stays available under its license if you want to fork it.
 
-Check out the [help wanted][hw] label if you're looking for a place to get started!
-
-FROST follows the [conventional commits][conventional] standard for the commits
-merged to main. Since PRs are squashed before merging to main, the PR titles
-should follow the conventional commits standard so that the merged commits
-are conformant.
-
-[hw]: https://github.com/ZcashFoundation/frost-zcash-demo/labels/E-help-wanted
-[conventional]: https://www.conventionalcommits.org/en/v1.0.0/#specification
+To report a security issue, do not open a public issue. Report it privately through
+[GitHub security advisories](https://github.com/ZcashFoundation/frost-tools/security/advisories/new).

@@ -1,3 +1,5 @@
+# A limit of 0 turns off version update PRs. Dependabot security updates are a
+# separate repository setting and keep working if they are enabled.
 version: 2
 updates:
 - package-ecosystem: github-actions
@@ -5,13 +7,11 @@ updates:
   schedule:
     interval: monthly
     timezone: America/New_York
-  open-pull-requests-limit: 10
+  open-pull-requests-limit: 0
 - package-ecosystem: cargo
   directory: "/"
-  # Update only the lockfile. We shouldn't update Cargo.toml unless it's for
-  # a security issue, or if we need a new feature of the dependency.
   versioning-strategy: lockfile-only
   schedule:
     interval: monthly
     timezone: America/New_York
-  open-pull-requests-limit: 10
+  open-pull-requests-limit: 0
